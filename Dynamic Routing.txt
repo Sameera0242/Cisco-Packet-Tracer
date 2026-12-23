@@ -1,0 +1,11 @@
+en 
+conf t
+router rip
+network 192.168.1.0
+network 192.168.2.0
+network 192.168.3.0
+network 192.168.4.0
+network 192.168.5.0
+network 192.168.6.0
+end
+
