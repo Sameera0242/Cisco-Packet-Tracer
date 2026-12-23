@@ -94,7 +94,7 @@ RIP allows routers to dynamically learn routes to remote networks without manual
 - Dynamic routing using RIP.
 - Communication between multiple routers.
 - Server connectivity.
-
+![image alt](https://github.com/Sameera0242/Cisco-Packet-Tracer/blob/53ce7f70aba5ab57dd132b0c3040d5dd6ba55c09/Command%20Prompt)
 ## Learning Outcomes
 
 Through this project, I learned how to:
