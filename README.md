@@ -6,7 +6,7 @@
 This project demonstrates the design and configuration of a computer network using **Cisco Packet Tracer**. It connects multiple computers, switches, routers, and a server using VLANs and dynamic routing.
 
 The main objective is to improve network organization, enable communication between different VLANs, and establish communication between multiple networks using the RIP routing protocol.
-
+!(image alt){https://github.com/Sameera0242/Cisco-Packet-Tracer/blob/eb5d7483cfd0d8326baa82bf9ad94e798ede4135/Screenshot%202026-12-23%20122905.png}
 ## Network Topology
 
 The network consists of:
